@@ -1,0 +1,9 @@
+{
+  "name": "Noble Dental Care",
+  "description": "A modern, responsive landing page for Noble Dental Care in Nallagandla, featuring an AI-powered dental assistant, medical product shop, and integrated booking systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

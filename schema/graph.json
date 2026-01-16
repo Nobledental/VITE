@@ -1,0 +1,14 @@
+
+{
+  "@context": "https://schema.org",
+  "@id": "https://nobledentalnallagandla.in/#organization",
+  "@type": ["MedicalBusiness", "Dentist", "LocalBusiness"],
+  "name": "Noble Dental Care Nallagandla",
+  "description": "Multi-specialty dental centre in Nallagandla, Hyderabad.",
+  "url": "https://nobledentalnallagandla.in/",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "427"
+  }
+}
